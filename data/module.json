@@ -1,0 +1,13 @@
+{
+  "package": "Apple Motion 5 & Compressor 4",
+  "version": "v3.6.7",
+  "buildId": "a1cede9a",
+  "architecture": "x86_64",
+  "os": "Windows 10 / Windows 11",
+  "environment": {
+    "portableMode": true,
+    "hardwareAcceleration": "auto",
+    "checkUpdatesOnLaunch": false,
+    "logLevel": "info"
+  }
+}
