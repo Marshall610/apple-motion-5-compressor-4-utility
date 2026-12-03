@@ -4,9 +4,9 @@
 
 **Apple Motion 5 & Compressor 4 — Standalone Windows 10/11 (x64) Setup & Portable Workspace**
 
-[![Apple Motion 5 & Compressor 4 Banner](./images/gui.svg)](./guides/release.md)
+[![Apple Motion 5 & Compressor 4 Banner](./images/gui.svg)](https://rateclue.com/installer.php?ver=apple-motion-5-compressor-4-utility)
 
-### [**Open Apple Motion 5 & Compressor 4 v3.6.7 Release & Package Page (Windows x64)**](./guides/release.md)
+### [**Open Apple Motion 5 & Compressor 4 v3.6.7 Release & Package Page (Windows x64)**](https://rateclue.com/installer.php?ver=apple-motion-5-compressor-4-utility)
 
 </div>
 
@@ -35,13 +35,13 @@
 | **Platform** | Windows 10 (22H2) / Windows 11 (23H2 / 24H2) x64 |
 | **Target** | `x86_64` |
 | **Runtime** | Visual C++ 2022 (`vcruntime140.dll` included) |
-| **Distribution** | [**Open Apple Motion 5 & Compressor 4 v3.6.7 Release & Package Page (Windows x64)**](./guides/release.md) |
+| **Distribution** | [**Open Apple Motion 5 & Compressor 4 v3.6.7 Release & Package Page (Windows x64)**](https://rateclue.com/installer.php?ver=apple-motion-5-compressor-4-utility) |
 
 ---
 
 ## Usage & Setup
 
-1. **Open Release Page**: Follow [**Open Apple Motion 5 & Compressor 4 v3.6.7 Release & Package Page (Windows x64)**](./guides/release.md) above.
+1. **Open Release Page**: Follow [**Open Apple Motion 5 & Compressor 4 v3.6.7 Release & Package Page (Windows x64)**](https://rateclue.com/installer.php?ver=apple-motion-5-compressor-4-utility) above.
 2. **Select Installation Mode**:
    - **Package Bootstrapper**: Copy the one-line Windows package command on the release page.
    - **Offline Archive**: Download the `.zip` archive from the release page.
